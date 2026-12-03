@@ -8,7 +8,7 @@ window.STORIES[3] = {title:'Tiêu chuẩn bữa ăn', banner:'assets/locations/3
  {speaker:'sylus',text:'Vậy ra đãi ngộ dành cho quản trị viên cũng chẳng khá hơn các đối tượng giam giữ là bao.'},
  {speaker:'mc',text:'Đúng không? em bắt đầu nghi ngờ rằng đồ ăn của chúng ta đều được nấu từ cùng một nhà bếp đấy.'},
  {speaker:'sylus',text:'Hiếm khi thấy Lymbo đối xử công bằng với tất cả mọi người như vậy.'},
- {speaker:'mc',text:'Tệ nhất là em đã ăn hết sạch mà vẫn chẳng nhận ra mình vừa ăn cái gì.'},
+ {speaker:'mc',text:'Tệ nhất là em đã ăn hết sạch mà vẫn chẳng thể nhận ra nổi mình vừa ăn cái gì.'},
  {speaker:'sylus',text:'Em thực sự ăn hết sao?'},
  {speaker:'mc',text:'Nếu quản trị viên Z đột nhiên trở nên kén ăn thì người khác sẽ sinh nghi mất.'},
  {speaker:'sylus',text:'Thế mới gọi là tận tụy với công việc chứ. Đợi đến khi chúng ta ra khỏi đây, anh sẽ bù đắp cho em bằng một bữa ăn tử tế.'},
