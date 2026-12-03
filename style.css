@@ -798,13 +798,22 @@ dialog article {
 
     /* Văn bản Opening và Finishing */
 
-    .cinema-text {
-        font-size: clamp(
-            11px,
-            calc(var(--cinema-size, 18px) * .78),
-            var(--cinema-size, 18px)
-        );
-    }
+    /* Văn bản Opening và Finishing trên điện thoại */
+
+.cinema-text {
+    font-size: clamp(
+        11px,
+        calc(var(--cinema-size, 18px) * .78),
+        var(--cinema-size, 18px)
+    );
+
+    /* Chiều rộng khung văn bản */
+    width: 85% !important;
+    max-width: 85%;
+
+    /* Căn giữa văn bản */
+    text-align: center;
+}
 
 
     /* Chiều rộng popup */
