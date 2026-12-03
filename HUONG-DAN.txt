@@ -1,0 +1,21 @@
+PERIL FORTH — HƯỚNG DẪN
+1. Giải nén toàn bộ ZIP, mở index.html bằng Chrome. Giữ nguyên thư mục con.
+2. config.js: sửa tên sự kiện, tên địa điểm, tên nhân vật, các nút, nội dung mở đầu/kết thúc. x/y là phần trăm vị trí tâm chữ; width là % chiều rộng; size là px; speed là ms mỗi ký tự; hold là ms sau khi gõ xong. Video mặc định tắt tiếng để trình duyệt cho phép tự phát. requireAll: true nếu muốn bắt buộc đọc đủ sáu cuộc trước khi hoàn tất.
+3. stories/story-01.js đến story-06.js: sửa title, banner, lines. Thêm dòng {speaker:'sylus',text:'Nội dung',avatar:'assets/avatars/ten.webp'}, hoặc speaker:'mc'. Dùng **đậm**, *nghiêng*, \n xuống dòng. Nội dung hiện là chỗ trống mẫu, không phải bản dịch chính thức.
+4. style.css: các biến đầu file chỉnh kích thước popup, avatar, chữ, khoảng cách. Font Nunito tải từ Google Fonts khi có mạng.
+5. assets: thay ảnh/video bằng file của em hoặc đổi đường dẫn trong config.js và stories. Ảnh địa điểm và avatar được cắt từ ảnh mẫu; nền bản đồ lấy từ video, giao diện được dựng lại bằng CSS thay vì xóa chữ trên toàn bộ screenshot. Một số chi tiết HUD nhỏ trong ảnh cắt có thể còn sót. Video nền dùng chế độ cover, có thể cắt mép khi tỷ lệ màn hình khác; đổi object-fit:contain nếu muốn thấy toàn bộ khung.
+6. Wix Studio: đưa toàn bộ thư mục lên hosting tĩnh (ví dụ GitHub Pages), sau đó nhúng URL bằng Embed a Site. Chỉnh chiều cao iframe phù hợp. Không chỉ dán index.html riêng vì cần các file liên quan. Chưa kiểm thử trực tiếp trên Wix.
+7. Tiến độ được tính khi cuộn đến cuối hội thoại và giữ trong phiên trang hiện tại; tải lại sẽ bắt đầu từ đầu. Nút Hoàn tất mặc định luôn khả dụng.
+
+RESPONSIVE 2.0: CSS cuối file style.css điều khiển bố cục vừa màn hình. Video dùng object-fit: contain để không cắt hình (có thể có viền trống). Màn hình rất thấp hoặc tiêu đề dài có thể cần cuộn. Nếu nhúng Wix, đặt chiều cao iframe phù hợp với màn hình; CSS không thể tự thay đổi chiều cao iframe bên ngoài. Thay style.css và script.js nếu đã nhập nội dung vào bản cũ.
+
+PHIÊN BẢN 3.0 — HOTSPOTS
+Ảnh gốc: assets/backgrounds/original.webp. Không chỉnh sửa pixel. Sáu vùng bấm trong suốt dùng tọa độ phần trăm trong config.js, tự co cùng ảnh. Nút Hoàn tất đặt ở góc dưới bên phải ảnh. originalLabels: false phủ nhãn địa điểm tiếng Việt (không xóa chữ gốc khỏi ảnh). Các chữ khác nằm trong ảnh gốc, không sửa bằng config. Tiến độ thật vẫn được tính trong code nhưng tiến độ in trên ảnh là tĩnh.
+
+PHIÊN BẢN 4.0
+- Hai ảnh nền mới được giữ nguyên trong assets/backgrounds.
+- config.js: chỉnh title, subtitle, locations, các tọa độ labelPositions (x,y,rộng,cao theo %), popupBackground, opening và ending.
+- Mỗi truyện có thể thêm background:'assets/backgrounds/cua-so-pop-up.webp' để thay nền riêng.
+- Mỗi lời thoại có thể thêm avatar:'assets/avatars/ten.webp', avatarSize:60 (px), hoặc avatar:false để ẩn. Bỏ avatar để dùng mặc định.
+- Banner hành lang đã nằm trong ảnh popup, trường banner cũ không còn hiển thị riêng.
+- Chỉnh CSS cuối file (mục 4.0) để thay vị trí và kiểu chữ. Hai video và nội dung mẫu từ ZIP 3.0 được giữ lại. Nếu đã dịch truyện, sao chép các file stories của em vào bản mới.
