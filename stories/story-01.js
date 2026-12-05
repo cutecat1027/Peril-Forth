@@ -47,11 +47,11 @@ window.STORIES[1] = {title:'Tuyến đường tuần tra', banner:'assets/locati
 },
 {
     speaker:'sylus',
-    text:'Xem ra đối tượng giam giữ ở Khu Một được chăm sóc chu đáo thật đấy.'
+    text:'Xem ra đối tượng giam giữ ở khu Một được chăm sóc chu đáo thật đấy.'
 },
 {
     speaker:'mc',
-    text:'Bởi vì em là quản trị viên của Sảnh Một mà.'
+    text:'Bởi vì em là quản trị viên của Khu Một mà.'
 },
 {
     speaker:'sylus',

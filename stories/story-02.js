@@ -1,7 +1,7 @@
 // Thay tiêu đề và thêm lời thoại. Có thể thêm avatar riêng: avatar:'assets/avatars/ten.webp'.
 // Dùng **in đậm**, *in nghiêng*, \n để xuống dòng.
 window.STORIES[2] = {title:'Vật trưng bày quý giá', banner:'assets/locations/2.webp', lines:[
- {speaker:'mc',text:'Mỗi lần bước vào Khu Một, em đều có cảm giác như mình đang bước vào một tủ trưng bày khổng lồ.'},
+ {speaker:'mc',text:'Mỗi lần bước vào khu Một, em đều có cảm giác như mình đang bước vào một tủ trưng bày khổng lồ.'},
  {speaker:'sylus',text:'Cô quản trị viên đang dành chút thời gian để chiêm ngưỡng vật trưng bày của mình đấy à?'},
  {speaker:'mc',text:'Trang thiết bị ở đây khác hẳn những khu còn lại. Một khối chóp tam giác có thể chuyển sang trạng thái trong suốt, một chiếc giường lơ lửng ở chính giữa... Họ đúng là không tiếc tiền đầu tư cho vật trưng bày này.'},
  {speaker:'sylus',text:'Xem ra cũng đủ để khiến em phải dừng chân ngắm nhìn.'},

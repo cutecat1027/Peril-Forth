@@ -7,7 +7,7 @@ window.STORIES[6] = {title:'Điểm mù chí mạng', banner:'assets/locations/6
  {speaker:'mc',text:'Ừ. Nhật ký giám sát ghi lại từng chi tiết trong ngày của em, từ những nơi em đã đến, những người em đã gặp, cho đến thời gian em lưu lại ở mỗi nơi.'},
  {speaker:'sylus',text:'Bất kỳ hệ thống nào cũng có điểm mù.'},
  {speaker:'mc',text:'Chẳng hạn như?'},
- {speaker:'sylus',text:'Mỗi ngày, hệ thống đều ghi nhận việc quản trị viên Z bước vào Sảnh Một.'},
+ {speaker:'sylus',text:'Mỗi ngày, hệ thống đều ghi nhận việc quản trị viên Z bước vào Khu Một.'},
  {speaker:'sylus',text:'Nhưng tất cả những gì nó nhìn thấy chỉ là một quản trị viên và một đối tượng giam giữ.'},
  {speaker:'mc',text:'Điều đó có vấn đề gì sao?'},
  {speaker:'sylus',text:'Có một khả năng duy nhất mà nó chưa từng tính đến...'},
